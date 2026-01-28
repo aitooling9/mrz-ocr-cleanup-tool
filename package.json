@@ -1,0 +1,12 @@
+{
+  "name": "mrz-ocr-cleanup-tool",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fix the O/0, I/1, S/5 and B/8 mistakes OCR makes when it reads a passport or ID card MRZ, using the field layout.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
